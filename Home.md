@@ -1,3 +1,3 @@
 Welcome to the current-construction wiki!
 
-[Deployment steps](deployment.md)
+Use the sidebar to navigate to other pages.
